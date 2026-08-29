@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northstar Help Desk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">N</span><span>northstar</span></div>
+        <div class="sidebar-copy">
+          <span class="eyebrow">Support, simplified</span>
+          <h1>Answers that point you forward.</h1>
+          <p>Ask a question in plain language. Northstar searches our help library and surfaces the closest answer.</p>
+        </div>
+        <div class="status"><span class="status-dot"></span><span>Knowledge base online</span></div>
+        <div class="sidebar-footer">FAQ assistant <span>v1.0</span></div>
+      </aside>
+
+      <section class="chat-card" aria-label="Northstar FAQ assistant">
+        <header class="chat-header">
+          <div class="avatar">N<span class="online-dot"></span></div>
+          <div><h2>Northstar assistant</h2><p>Usually replies instantly</p></div>
+          <button id="clear-chat" class="icon-button" type="button" title="Clear conversation" aria-label="Clear conversation">↻</button>
+        </header>
+
+        <div id="messages" class="messages" aria-live="polite">
+          <div class="message-row bot-row">
+            <div class="avatar small">N</div>
+            <div class="message bot-message"><p>Hi, I’m Northstar. What can I help you find today?</p><time>Just now</time></div>
+          </div>
+          <div class="suggestions" id="suggestions">
+            <button type="button" data-question="How do I reset my password?">Reset my password</button>
+            <button type="button" data-question="Can I cancel my subscription?">Cancel my subscription</button>
+            <button type="button" data-question="Is there a free trial?">Tell me about the trial</button>
+          </div>
+        </div>
+
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="question">Ask a question</label>
+          <input id="question" name="question" autocomplete="off" placeholder="Ask a question about Northstar..." required />
+          <button type="submit" aria-label="Send question" title="Send question">↑</button>
+        </form>
+        <p class="privacy-note">Answers are generated from the Northstar help center</p>
+      </section>
+    </main>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>

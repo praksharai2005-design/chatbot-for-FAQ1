@@ -1,0 +1,98 @@
+FAQS = [
+    {
+        "question": "How do I reset my password?",
+        "answer": "Select Forgot password on the sign-in screen, enter your email, and follow the reset link we send you.",
+        "category": "Account",
+        "phrases": ["forgot login", "cannot log in", "can't access my account", "recover account"],
+    },
+    {
+        "question": "How can I update my billing information?",
+        "answer": "Open Settings, choose Billing, then select Update payment method. Your new details are saved for the next invoice.",
+        "category": "Billing",
+        "phrases": ["change payment details", "update card", "change credit card", "edit billing details"],
+    },
+    {
+        "question": "Can I cancel my subscription?",
+        "answer": "Yes. Go to Settings > Plan, select Cancel subscription, and confirm. Your access stays active until the end of the current billing period.",
+        "category": "Billing",
+        "phrases": ["stop my subscription", "end my plan", "unsubscribe", "close my subscription"],
+    },
+    {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept Visa, Mastercard, American Express, and most major debit cards. Payment options can vary by country.",
+        "category": "Billing",
+        "phrases": ["which cards can I use", "how can I pay", "supported payment types"],
+    },
+    {
+        "question": "How do I export my data?",
+        "answer": "Go to Settings > Privacy, choose Export data, and confirm your request. We will email you a download link when it is ready.",
+        "category": "Privacy",
+        "phrases": ["download my information", "get a copy of my data", "download my data", "export account data"],
+    },
+    {
+        "question": "How long does customer support take to respond?",
+        "answer": "Our support team usually replies within one business day. Replies may take longer on weekends and holidays.",
+        "category": "Support",
+        "phrases": ["when will support reply", "how fast is support", "contact support"],
+    },
+    {
+        "question": "Is there a free trial?",
+        "answer": "Yes. New accounts include a 14-day free trial with access to the full feature set. No charge is made during the trial.",
+        "category": "Plans",
+        "phrases": ["try it for free", "trial period", "free account trial"],
+    },
+    {
+        "question": "Can I change my plan?",
+        "answer": "Open Settings > Plan and choose Change plan. Upgrades apply immediately; downgrades begin at your next renewal.",
+        "category": "Plans",
+        "phrases": ["upgrade my plan", "downgrade my plan", "switch plans", "change subscription plan"],
+    },
+    {
+        "question": "How do I create an account?",
+        "answer": "Select Get started, enter your name and email, create a password, and confirm your email address.",
+        "category": "Account",
+        "phrases": ["sign up", "register", "make a new account", "join Northstar"],
+    },
+    {
+        "question": "How do I change my email address?",
+        "answer": "Open Settings > Profile, edit your email address, and confirm the verification email sent to your new address.",
+        "category": "Account",
+        "phrases": ["update my email", "change account email", "use a different email"],
+    },
+    {
+        "question": "How do I enable two-factor authentication?",
+        "answer": "Go to Settings > Security, select Two-factor authentication, and follow the steps to connect an authenticator app.",
+        "category": "Security",
+        "phrases": ["enable 2FA", "turn on two step verification", "secure my account", "enable MFA"],
+    },
+    {
+        "question": "How do I request a refund?",
+        "answer": "Contact support from the Help menu with your account email and invoice number. We review eligible refund requests within five business days.",
+        "category": "Billing",
+        "phrases": ["get my money back", "refund payment", "reverse a charge", "billing refund"],
+    },
+    {
+        "question": "Where can I find my invoices?",
+        "answer": "Open Settings > Billing and select Invoice history to view or download your past invoices.",
+        "category": "Billing",
+        "phrases": ["download receipt", "billing receipts", "past invoices", "find my receipt"],
+    },
+    {
+        "question": "Is my data secure?",
+        "answer": "We encrypt data in transit and at rest, restrict internal access, and continuously monitor our systems for security issues.",
+        "category": "Security",
+        "phrases": ["is Northstar safe", "data protection", "how is my data protected", "security practices"],
+    },
+    {
+        "question": "How do I contact support?",
+        "answer": "Open the Help menu in your account and select Contact support. Include as much detail as possible so we can help quickly.",
+        "category": "Support",
+        "phrases": ["talk to support", "send a support request", "contact customer service", "get help"],
+    },
+    {
+        "question": "Does Northstar have a mobile app?",
+        "answer": "Yes. The Northstar mobile app is available for iOS and Android. Search for Northstar in your device's app store.",
+        "category": "Product",
+        "phrases": ["phone app", "android app", "iPhone app", "use Northstar on mobile"],
+    },
+]
